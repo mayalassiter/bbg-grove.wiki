@@ -1,3 +1,5 @@
 To run our example python code, you first need to make sure you have a new disk image on you BeagleBone. After getting a usable disk image successfully installed, you then need to set up the interface for the BeagleBone to use and recognize all of the ports and pins we'll be using. To do so we depend on the Adafruit_BBIO Library. A great set up walk-through can be found [here](https://learn.adafruit.com/setting-up-io-python-library-on-beaglebone-black/overview) 
 
 While the guide walks through the set up process with the BeagleBone Black, the guide works for the BeagleBone Green and the BeagleBone Green-Wireless.
+
+Our repository contains example code for using Grove sensors with the BeagleBone Green and BeagleBone Green Wireless. Each of the code examples in the examples directory of the repository is included in the README found there. The README files include a description of how to run the code, and what the expected values should be and how they could be used.
