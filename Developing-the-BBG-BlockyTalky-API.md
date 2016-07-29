@@ -1,0 +1,1 @@
+Here I will write about the architecture run down and plan for the BBG api. (for now this will be describing the Adafruit BBIO library and python querier. Later this will only need the explanation of the elixir modules)
