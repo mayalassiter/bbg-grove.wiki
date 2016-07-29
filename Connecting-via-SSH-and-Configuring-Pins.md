@@ -19,3 +19,5 @@ There are a few reasons you might need to configure pins from the command line. 
 We will walk through changing a pin mode from UART to GPIO. You can see the default BBG pin diagram here. You can change this behavior by editing the "/config_pin" file with your favorite text editor over ssh. The UART Grove port is given the pin macro "P9_22" and the on board I2C Grove port is "P9_20".
 
 Next, you'll want to set up Git and the Dev Environment on your BBG here.
+
+You can also change pin output from the command line. This is because our Linux operating system can treat everything like files, even pins! So you can manually control and read these values from your terminal just like normal text. To do so type "sudo cd /sys/class/gpio/gpio2" to be reading pins as local files. You then can use the echo command to write to or read from pins.
