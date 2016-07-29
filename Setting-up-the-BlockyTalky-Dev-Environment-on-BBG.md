@@ -1,4 +1,5 @@
-This guide will walk through using the command line and SSH to set up the BlcokyTalky Development Environment on your BBG. First, get the git repository by cloning the BlockyTalky repository here. 
+This guide will walk through using the command line and SSH to set up the BlcokyTalky Development Environment on your BBG.
+First, get the git repository by cloning the BlockyTalky repository here. 
 
 Type "cd blocktalky/"
 Type "sudo tar xvfw erlang.tar.gz && "sudo mv erlang /usr/local/lib"
