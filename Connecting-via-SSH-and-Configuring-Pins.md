@@ -1,5 +1,6 @@
 This page will walkthrough connecting your BeagleBoneGreen (BBG) to a network and using ssh to configure pins on your BBG. 
 
+**Connecting via SSH**
 First, connect your BBG to your network via ethernet cable. If you want the full IP address of your board, surf to your router gateway and look for the device "beaglebone". You can use this full IP address to ssh into your device, even from other networks.
 
 To ssh into your device, open a terminal window and type "ssh debian@beaglebone". If you are using ssh from another network or want to use the full IP address just type "ssh debain@<ip-address>".
